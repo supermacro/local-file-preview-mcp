@@ -1,0 +1,2 @@
+"""MCP file preview package."""
+
